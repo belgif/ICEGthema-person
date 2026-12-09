@@ -1,6 +1,6 @@
 .idea
 *.ldb
 *.xlsm
-persoon*.j2
+person*.j2
 ~*
 resources/examples/identifier/adms.jsonld
