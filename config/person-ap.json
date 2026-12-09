@@ -1,19 +1,28 @@
 [
-    {
-        "name": "person",
-        "type": "ap",
-        "eap": "person-ap.eap",
-        "diagram": "person",
+  {
+    "name": "person",
+    "type": "ap",
+    "eap": "person-ap.eap",
+    "diagram": "ICEG-Person-IM-withEnumerations",
+    "template": "person.j2",
+    "title": "Person",
+    "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+    "publication-date": "2026-12-09",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "contributors-file": "stakeholders.csv",
+    "contributors-column": "Role",
+    "site": "site-skeleton/person",
+    "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
+    "versionurl": "https://belgif.github.io/thematic/models/person",
+    "feedbackurl": "https://github.com/belgif/thematic/issues",
+    "translation": [
+      {
+        "language": "en",
         "template": "person.j2",
         "title": "Person",
-        "publication-state": "Working Draft",
-        "publication-date": "2026-12-09",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "contributors-file": "stakeholders.csv",
-        "contributors-column": "Role",
-        "site": "site-skeleton/person",
-        "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
-        "versionurl": "https://belgif.github.io/thematic/models/person",
-        "feedbackurl": "https://github.com/belgif/thematic/issues"
-    }
+        "translationjson": "person_en.json",
+        "mergefile": "person_en_merged.jsonld"
+      }
+    ]
+  }
 ]
