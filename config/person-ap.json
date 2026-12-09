@@ -2,19 +2,18 @@
     {
         "name": "person",
         "type": "ap",
-        "eap": "ICEG-Person.eap",
-        "diagram": "ICEG-Person-AP",
+        "eap": "person-ap.eap",
+        "diagram": "person",
         "template": "person.j2",
-        "title": "Application Profile Person",
-        "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/OntwerpStandaard",
+        "title": "Person",
+        "publication-state": "Working Draft",
         "publication-date": "2026-12-09",
         "license": "https://creativecommons.org/licenses/by/4.0/",
         "contributors-file": "stakeholders.csv",
         "contributors-column": "Role",
         "site": "site-skeleton/person",
-        "repourl": "https://github.com/belgif/ICEGthema-person/tree/main",
+        "repourl": "https://github.com/belgif/ICEGthema-imkl/tree/main",
         "versionurl": "https://belgif.github.io/thematic/models/person",
         "feedbackurl": "https://github.com/belgif/thematic/issues",
-        "standaardregisterurl": "TODO"
     }
 ]
