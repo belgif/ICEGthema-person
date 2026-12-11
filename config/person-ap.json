@@ -18,10 +18,24 @@
     "translation": [
       {
         "language": "en",
-        "template": "person.j2",
+        "template": "person_en.j2",
         "title": "Person",
         "translationjson": "person_en.json",
         "mergefile": "person_en_merged.jsonld"
+      },
+      {
+        "language": "nl",
+        "template": "person_nl.j2",
+        "title": "Persoon",
+        "translationjson": "person_nl.json",
+        "mergefile": "person_nl_merged.jsonld"
+      },
+      {
+        "language": "fr",
+        "template": "person_fr.j2",
+        "title": "Personne",
+        "translationjson": "person_fr.json",
+        "mergefile": "person_fr_merged.jsonld"
       }
     ]
   }
