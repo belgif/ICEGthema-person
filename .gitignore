@@ -1,5 +1,4 @@
-.idea
-*.ldb
-*.xlsm
-~*
-resources/examples/identifier/adms.jsonld
+.vscode/
+*.html
+*.xls*
+*.eap
