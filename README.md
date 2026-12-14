@@ -1,8 +1,8 @@
-# OSLOthema-mijnThema
+# OSLOthema-Person
 
-Branch voor configuratie van de standaard op het standaardenregister.
+Branch for the configuration of the standard on the standard-register.
 
-__ICEG thema repository for the thematic traject "Cables and Pipes".__
+__ICEG thema repository for the thematic traject "Person".__
 
 This GitHub has two branches:
 
